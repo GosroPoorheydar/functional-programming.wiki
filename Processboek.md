@@ -50,7 +50,7 @@ the Wiki.
 
     return answersforQuestion //array van antwoorden voor een specifieke vraag.
 
-_A part of the code from the lecture that is Still don't understand fully_
+_A part of the code from the lecture that is still don't fully understand_
 
 
 
