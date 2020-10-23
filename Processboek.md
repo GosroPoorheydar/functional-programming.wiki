@@ -69,3 +69,5 @@ progress with the task that was given.
 
 ### Friday october 23thrd
 
+Friday i started up a call in our support group and i was helped by Max and Nino on the basics
+of using filter.
