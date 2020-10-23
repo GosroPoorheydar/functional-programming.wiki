@@ -34,6 +34,52 @@ I still struggle with making any meaningfull changes on my own. We then had a co
 the teachers expect to see from our github repositories. Mostly concerning the contents of 
 the Wiki.
 
+console.log("hello world");
+
+const surveyAnswers = data;
+console.log(surveyAnswers);
+
+//console.log(surveyAnswers[0])
+
+console.log(surveyAnswers[0]['bijbaan'])
+
+
+let kolomNaam = "relatie"
+let lijstAntwoorden = getAnswersForQuestion(surveyAnswers, kolomNaam)
+
+console.log("Survey answers are: ", lijstAntwoorden)
+
+lijstAntwoorden = getAnswersForQuestion(surveyAnswers, [kolomNaam])
+
+// returns all answers for a specific question in an array.
+function getAnswersForQuestion(answers, question) {
+
+    if (answers.length === 0) {
+        console.error("Array must have items in it")
+        return
+        //geef answers een waarde
+    }
+
+    let answersforQuestion = []
+    for (answer of answers) {
+        answersforQuestion.push(answer[question])
+
+    }
+
+    return answersforQuestion //array van antwoorden voor een specifieke vraag.
+
+}
+
+
+
+console.log(getAnswersForQuestion(surveyAnswers));
+
+
+console.log(surveyAnswers[2].relatie.toLocaleLowerCase())
+
+const specificAnswers = surveyAnswers.map(answer => answer[kolomNaam])
+
+
 ### Thursday  october 22nd
 
 Today i continued working in freecodeCamp primarily focusing on functions, objects & arrays.
