@@ -118,4 +118,3 @@ function getFilteredAnswers(results) {
 ```
 _I made code capable of filtering out the relation data within the survey on data that is decisive.("ja" Or "Nee")_
 
-![](file:///C:/Users/gosro/Pictures/Screenshots/Screenshot%20(429).png)
