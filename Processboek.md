@@ -54,12 +54,8 @@ the Wiki.
 
 
 
-console.log(getAnswersForQuestion(surveyAnswers));
 
 
-console.log(surveyAnswers[2].relatie.toLocaleLowerCase())
-
-const specificAnswers = surveyAnswers.map(answer => answer[kolomNaam])
 
 
 ### Thursday  october 22nd
