@@ -115,3 +115,5 @@ function getFilteredAnswers(results) {
     return result;
 
 }
+
+_I made code capable of filtering out the relation data within the survey on data that is decisive._
