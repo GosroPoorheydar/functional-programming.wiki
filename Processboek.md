@@ -50,7 +50,7 @@ the Wiki.
 
     return answersforQuestion //array van antwoorden voor een specifieke vraag.
 
-}
+
 
 
 
