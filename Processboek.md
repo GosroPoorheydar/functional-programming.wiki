@@ -70,4 +70,14 @@ progress with the task that was given.
 ### Friday october 23thrd
 
 Friday i started up a call in our support group and i was helped by Max and Nino on the basics
-of using filter.
+of using filter. I was also helped by Victor on how to use functions. I made code that filter the 
+answers relating to relatie.
+
+const surveyAnswers = data;
+
+let kolomNaam = "relatie"
+
+let lijstAntwoorden = getAnswersForQuestion(surveyAnswers, kolomNaam)
+
+console.log("All survey answers are: ", lijstAntwoorden);
+console.log("All filtered survey answers are: ", getFilteredAnswers());
