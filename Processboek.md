@@ -121,3 +121,8 @@ _I made code capable of filtering out the relation data within the survey on dat
 ![Results of my code](https://github.com/GosroPoorheydar/functional-programming/blob/main/Screenshot%20(429).png)
 
 _Results of my code. The first result is before the filter and the second result is after._
+
+### Monday October 26th
+
+Today we started with a lecture on API's and how to use them. Then we held a brainstorm session in our support groups
+with the purpose 
