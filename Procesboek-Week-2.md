@@ -3,7 +3,7 @@
 Today we started with a lecture on API's and how to use them. Then we held a brainstorm session in our support groups
 with the purpose 
 
-# Hoofdvraag Heeft de relatieve/hemelsbrede afstand tussen parkeergarages invloed op de individuele prijs van deze garages?
+## Hoofdvraag: Heeft de relatieve/hemelsbrede afstand tussen parkeergarages invloed op de individuele prijs van deze garages?
 
 ### Tuesday October 27th
 
