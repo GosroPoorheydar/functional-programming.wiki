@@ -50,6 +50,8 @@ _I made code capable of filtering out the relation data within the survey on dat
 _Results of my code. The first result is before the filter and the second result is after._
 
 ```
+// Shows all unique values in an arry (Applicable to all data).
+
 function findUniqueValues(valueArray) {
     let uniqueArray = []
     valueArray.map(item => {
