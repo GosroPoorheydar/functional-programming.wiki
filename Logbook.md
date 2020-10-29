@@ -1,0 +1,1 @@
+### In this file i will compile the daily goings-on for every day.
