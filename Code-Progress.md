@@ -48,3 +48,17 @@ _I made code capable of filtering out the relation data within the survey on dat
 ![Results of my code](https://github.com/GosroPoorheydar/functional-programming/blob/main/Screenshot%20(429).png)
 
 _Results of my code. The first result is before the filter and the second result is after._
+
+```
+function findUniqueValues(valueArray) {
+    let uniqueArray = []
+    valueArray.map(item => {
+        if (uniqueArray.indexOf(item) == -1) {
+            uniqueArray.push(item)
+        }
+    })
+    return uniqueArray
+}
+
+```
+_I added code to this project to find all unique values in a data column._
