@@ -1,3 +1,5 @@
+
+
 ```const surveyAnswers = data;
 
 let kolomNaam = "relatie"
