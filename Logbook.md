@@ -96,8 +96,11 @@ not sell yourself short. We then continued with a live coding session where we f
 
 ### Wednesday October 28th
 
+Today we did peer reviews of our teammates guiding questions and subquestions. Focussing mostly on being conclusive and worthwile points to follow.
+We also had a lecture on using commits, exports and imports.
+
 ### Thursday October 29th
 
-
+Today we had 
 
 ### Friday October 30th
