@@ -1,6 +1,6 @@
 ## Debrief
 
-
+I am currently working for a dutch news institution called the "Volkskrant". We as students have been given the task of cleaning and transforming data pertaining to cars in dutch cities. This data will then be visualized in charts or maps so it can be used in articles by journalists.
 
 # functional-programming
 
