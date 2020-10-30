@@ -101,6 +101,7 @@ We also had a lecture on using commits, exports and imports.
 
 ### Thursday October 29th
 
-Today we had 
+Today we had a guest lecture from a data-specialist from the "volkskrant". She talked about her data progress and how she visualizes data. Then we held peer reviews of each others functional programming repositories. Then me and my support group continued working on code and our repositories throug Microsoft teams chat. 
 
 ### Friday October 30th
+
