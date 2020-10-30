@@ -1,6 +1,7 @@
 ## Debrief
 
 
+
 # functional-programming
 
  ### Guiding question :
