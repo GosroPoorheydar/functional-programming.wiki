@@ -67,6 +67,8 @@ _I added code to this project to find all unique values in a data column._
 
 ## RDW data code
 
+I started working with the main data. To this point i have been able to succesfully load in the data and select a specific column, however i have not been able to transform data for use. I have attempted to transform it by searching for all unique values, but this has so far been unsuccesful.
+
 ```
 //Step 1: load in the RDW Data. 
 
