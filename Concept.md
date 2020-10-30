@@ -1,31 +1,39 @@
 ## Debrief
 
 
-## Hoofdvraag: 
+# functional-programming
 
-### Heeft de relatieve/hemelsbrede afstand tussen parkeergarages invloed op de individuele prijs van deze garages?
+ ### Guiding question :
+ Does the relative/Absolute distance between parking garages have an impact on the individual price of these garages?
+ 
+ #### Required Data:
+ 
+ AreaID : Identifying code of a parking area or facility.
+ 
+ AreaManagerID : Identifying code of an owner/manager or parking-facilitator
+ 
+ AreaDesc : Name of area
+ 
+ UsageID : Description of the area.
+ 
+ Location : Location in Longitude/Latitude
+ 
+ FareCalculationCode : Code of a certain price calculation
+ 
+ FareCalculationDesc : The description of a certain price calculation
 
-Vereiste Data:
-AreaID : Identificatiecode van een parkeergebied of - faciliteit.
+### Verwachting: 
 
-AreaManagerID : Identificatiecode van de gebiedsbeheerder of parkeerexploitant.
 
-AreaDesc : Naam van Gebied
 
-UsageID : Beschrijving van wat voor soort gebied het is (GarageP)
+My expectations are that areas that contain a high amount of parking garages, will have more competitive prices, while areas with few parking garages will try to monopolize on that fact.
 
-Location : Locatie in Longitude/latitude
+I also expect densely populated areas to have higher prizes due to the high demand for parking spots.
 
-FareCalculationCode : Code van een bepaalde tariefberekening bij een gebiedsbeheerder.
+### Required API's :
 
-FareCalculationDesc : De omschrijving van een tariefberekening.
-
-Verwachting:
-Ik verwacht dat in een gebied waar veel parkeergarages liggen, de prijzen scherper zijn om competitief te blijven, terwijl er in een gebied met weinig parkeergarages de prijzen meer monopolistisch gestructureerd zijn.
-
-Ik verwacht ook dat in bevolkingsrijke gebieden de prijzen hoger zullen liggen vanwege de hoeveelheid vraag naar parkeerplaatsen.
-
-Vereiste API's :
 https://opendata.rdw.nl/resource/t5pc-eb34.json - GEO Parkeer Garages
 
 https://opendata.rdw.nl/resource/nfzq-8g7y.json - Open Data Parkeren: TARIEFBEREKENING
+
+
