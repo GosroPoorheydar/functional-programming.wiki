@@ -1,4 +1,4 @@
-
+## Surveydat code.
 
 ```const surveyAnswers = data;
 
@@ -64,3 +64,7 @@ function findUniqueValues(valueArray) {
 
 ```
 _I added code to this project to find all unique values in a data column._
+
+## RDW data code
+
+
