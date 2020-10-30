@@ -84,9 +84,8 @@ with the purpose
 ### Monday October 26th
 
 Today we started with a lecture on API's and how to use them. Then we held a brainstorm session in our support groups
-with the purpose 
+with the purpose. Then we were put to work constructing the guiding question that will form the basis of our assignment.
 
-## Hoofdvraag: Heeft de relatieve/hemelsbrede afstand tussen parkeergarages invloed op de individuele prijs van deze garages?
 
 ### Tuesday October 27th
 
